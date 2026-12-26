@@ -38,8 +38,7 @@ Replace this picture with your own. Take a screenshot of the finished welcome sc
 
 ## AI note
 
-Replace this line with one sentence that says what you asked AI, or write "I didn't use AI".
-
+i used VS Code's built in AI and done all the TODO's first i give him the command and let me know whats wrong then got to the TODO comment and on that it automatically correct the code after that i go to the code in the TODO's and press cmnd + z so i can see what changes in the code after that i press cmnd + shift + Z to see what's the change happen so this is the way i done this assignment.
 ## Next weeks
 
 Keep this repo. From week 4, each handout tells you how to add that week's starter files to it.
